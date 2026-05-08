@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# venv
+.venv/
+venv/
+env/
+
+# Сгенерируется при сборке (build-app.sh / icon.py)
+icon.png
+GigaAM.icns
+GigaAM.app/
+
+# IDE
+.vscode/
+.idea/
+
+# тесты/локальные артефакты
+/tmp/
+*.log
